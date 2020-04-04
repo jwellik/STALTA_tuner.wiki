@@ -1,7 +1,7 @@
 STA/LTA settings can have a major affect on your ability to automatically detect events on your network. This program allows you to interactively adjust different STA/LTA parameters to improve your network processing. There are no right answers for tuning your STA/LTA algorithm. Keep adjusting until you find something that represents your data well.
 
 Options that you can adjust interactively are:
-* STA/LTA algorithm
+* STA/LTA algorithm ([ObsPy — Full list of options](https://docs.obspy.org/tutorial/code_snippets/trigger_tutorial.html#available-methods)
 * STA and LTA window length
 * trigger on/off thresholds
 
