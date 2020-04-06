@@ -16,3 +16,5 @@ This is basically an attempt to measure the average amplitude of noise before a 
 * _Short_ LTA windows allow the LTA value to adjust, which can keep the STA/LTA ratio low even if seismic amplitude in the STA is growing. This diminishes trigger sensitivity.
 * _Longer_ LTA windows are generally more sensitive.
 * _Too long_ of LTA windows on stations with high seismic rates might include too many previous events, thus making the algorithm less sensitive.
+
+See the above document for more discussion and examples.
