@@ -10,6 +10,7 @@ Please note that this document is mainly aimed at tectonic earthquake detection.
 * _Shorter durations for STA will make your algorithm more sensitive to smaller events, but it will also make it more sensitive to noise spikes. Longer durations for STA will make your algorithm less sensitive to both._
 
 **LTA:**
+
 This is basically an attempt to measure the average amplitude of noise before a signal.
 * LTA should be longer than a few periods of normal fluctuations in background noise.
 * _Short_ LTA windows allow the LTA value to adjust, which can keep the STA/LTA ratio low even if seismic amplitude in the STA is growing. This diminishes trigger sensitivity.
